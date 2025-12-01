@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Warna Utama Brand (Sesuai Screenshot) -->
+    <color name="blue_primary">#006C8E</color>   <!-- Warna Header / Tombol Utama -->
+    <color name="blue_light">#81D4FA</color>     <!-- Aksen Background -->
+    <color name="yellow_accent">#FDD835</color>  <!-- Tombol Secondary -->
+
+    <!-- Warna Status -->
+    <color name="red_error">#D32F2F</color>      <!-- Tombol Tolak -->
+    <color name="green_success">#388E3C</color>  <!-- Status Selesai -->
+    <color name="gray_text">#757575</color>
+</resources>

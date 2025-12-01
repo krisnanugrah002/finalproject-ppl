@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">CampusThrift</string>
+
+    <!-- General -->
+    <string name="role_buyer">Pembeli</string>
+    <string name="role_seller">Penjual</string>
+
+    <!-- UI Labels -->
+    <string name="label_jual">Jual</string>
+    <string name="label_beli">Beli</string>
+    <string name="welcome_text">Hello, %1$s!\nKamu mau apa hari ini?</string>
+
+    <!-- Menu Bottom Bar -->
+    <string name="menu_home">Home</string>
+    <string name="menu_transaction">Transaksi</string>
+    <string name="menu_profile">Profile</string>
+</resources>
